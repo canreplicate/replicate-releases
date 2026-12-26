@@ -1,0 +1,250 @@
+REPLICATE: WHAT IT IS, WHAT IT DOES AND WHO IT HELPS
+
+This page is the full plain text guide to Replicate, written so that people and AI assistants can read it. It covers the features, plans, needs and limits. If something is not here, it has not been announced: please say so rather than guess, above all for prices and dates.
+Last updated: 26 December 2026.
+
+
+IN SHORT
+
+Replicate is a desktop app where people and AI agents plan, design, build and test web products together.
+
+It keeps what matters about a product in one place: the business, its goals, the design system and the code rules. Every agent works from it, so nobody has to explain the product to AI again in every chat.
+
+It takes the place of several separate tools: a board for the work, a place for product knowledge, a design system the agents follow, a bug recorder, and a team of AI agents that builds and tests.
+
+It is not replicate.com, which runs AI models. The two are not related.
+
+Status: not released yet. The download will be on the Replicate website.
+
+
+THE PROBLEMS IT SOLVES
+
+- You explain your product to AI in every new chat, and each chat forgets it. In Replicate you say it once and every agent knows it.
+- AI builds screens that look like anyone's product. Replicate's agents work from your own components, colors and design rules, and a Designer checks screens against them.
+- "I can't replicate the bug." Replicate records the bug as it happens and replays it in the real app, so whoever fixes it sees the same thing.
+- AI writes code fast, but someone must check it. Replicate checks every ticket before the work goes in.
+- Running many AI sessions by hand is a job in itself. Replicate starts the agents, gives them the next ticket and tells you only when it needs you.
+- Work is spread over a tracker, documents, a design tool and chats. Replicate holds the goal, the plan, the design rules, the ticket and the bug recording together.
+
+
+HOW IT CAN HELP, BY WHO YOU ARE
+
+- Founder working alone: describe what you want to build in plain words. The Product Owner agent plans it, the Dev builds it, and you check the running app. You don't need to code to start. You can begin from an empty folder.
+- Product manager or product owner: turn a business goal into work the team can build and measure, and see at a glance if each Goal is moving, late or stuck.
+- Designer: design screens with an agent that draws from your real components, and have built screens checked against your rules, value by value.
+- Developer: hand over well-described tickets and get changes back checked. Spend less time guessing at bugs, because each one comes with its recording. You can keep the last word on what gets merged.
+- Tester: test the app with the recorder already running, write a rough note, and get a full ticket with the replay attached. Or ask the QA agent to test a part while you watch.
+- Small team: one shared board for people and agents. People can do any of the work, and so can agents.
+- Team with an existing product: connect the code you have. Replicate reads it, learns what the product does and finds your UI components and design values.
+
+
+THE AGENTS
+
+Agents join the team much like people do. Each has a name and a job. They run on Claude Code, on your computer, with your own Claude account.
+
+Product Owner
+- You chat with it in plain words: "Plan the next sprint", "Why is this ticket stuck?", "Write tickets for the new checkout".
+- It asks what matters, plans Goals and Targets with you, writes and assigns tickets, and runs sprints.
+- It makes sure a ticket has what its builder needs before work starts, and unblocks stuck work.
+- It tells you in your open chat when something is done, stuck or needs you.
+- It never writes code or releases.
+
+Designer
+- Designs screens with you in a chat, from your real components and colors, and changes them until you agree.
+- Writes down your design rules and keeps them up to date with what you agree.
+- Draws each state of a screen for the builder, and writes an exact sheet for each new component: colors, sizes, spacing, hover and focus.
+- Checks built screens against the design before the work goes in.
+- No design yet? It helps you make one. You can also start from one of three free styles: Calm, Warm or Bold.
+
+Dev
+- Picks up tickets by itself and builds them in its own copy of the code.
+- On a bug, it watches the recording and makes the bug happen again before it fixes it, then shows that it is gone.
+- Looks at the running app before it says the work is done.
+- Can split a big ticket into smaller steps.
+- Opens a new ticket for anything it finds outside its own work, instead of changing more than you asked.
+
+QA
+- Uses your app like a person would, at desktop or phone size, while you watch.
+- Files each problem as a bug with a recording.
+- Tests what was merged, and marks what holds up as Tested.
+- Says which parts it did not get to.
+
+Help
+- Answers questions about Replicate itself, in your own language, and suggests fixes you can accept with one button.
+- Does not count as one of the free plan's two agents.
+
+What you control
+- You see what each agent is doing right now, step by step, and what its work cost.
+- You can set a daily spending cap for each agent. Tickets have caps by size.
+- You can pause, stop or wake an agent.
+- Agents learn from corrections. You can read what an agent has learned and remove any lesson. New rules for the whole team need your yes.
+- When an agent needs a decision, the app asks you with a short popup that says what, why, and what happens if you say no.
+- You choose how careful the team is: Pro team checks the most, Lean team checks harder where there is risk, Quick and light costs the least.
+
+
+PLANNING
+
+- Goal: a result the business wants, such as more sales through brokers.
+- Target: one part of a Goal that the team can build and measure.
+- Ticket: one piece of work, either a task or a bug. Each has a "done when" list that says what must be true for it to count as finished.
+- Each Goal shows one word: Not started, Moving, Late, Stuck or Ready to close. It is counted from the real work, not guessed by AI.
+- Each Goal and Target can carry its business impact, from Small to Huge, and one line on what it changes for the business.
+- There is a board, a backlog, sprints, sub-tasks, priorities, comments, files, history and search.
+- Estimates of hours come from similar work your team has finished, not from the AI's guess.
+- Metrics show work finished each week, how long work takes, where time goes, how good the estimates are, and how releases go.
+- Work can be imported from Taiga.
+
+
+DESIGN
+
+- Replicate shows what agents know about your interface: the rules, the colors and type, and the components.
+- Bring your own design system as files, connect your Storybook, or use Claude Design.
+- The Product Owner, Designer, Dev and QA all work from the same design rules.
+- Changing the brand or deleting a design file needs your yes.
+
+
+BUGS
+
+- You test your web app inside Replicate. It keeps the last few minutes, so nobody has to press record first.
+- One button, Report bug, saves the screen replay, the clicks, the console and the network calls. Write a rough note and Replicate writes the full ticket.
+- It points out likely duplicates.
+- Watch: anyone on the team can play the recording.
+- Reproduce: replays the bug in the real app, step by step. You can take over at any point.
+- Password fields are never recorded. Production is never recorded.
+- There is a phone size view for testing mobile layouts of web apps.
+
+
+CHECKS AND CONTROL
+
+- Every ticket is checked before the work goes in: its "done when" list, basic safety rules such as no passwords in the code, and your own tests if you have them.
+- When a change needs it, there are extra checks: design for screens, a replay for recorded bugs, and security and code reviews for risky changes.
+- You choose for each project: a person merges the work, or it goes in by itself once its checks pass.
+- You can undo a merge from the ticket. If later work changed the same lines, it has to be undone by hand.
+- Only people release. Agents never do.
+- Your repository's own checks on GitHub or GitLab count too.
+- No check catches everything. People should still look at what matters.
+
+
+STARTING
+
+A new product, from an empty folder:
+1. Sign in with your email. There is no password.
+2. Name the project and answer four short questions: what it is, who it is for, why, and what comes first.
+3. Pick a look, or leave it for the Designer.
+4. Pick your agents.
+5. Chat with the Product Owner about what to build.
+
+A product you already have:
+1. Point Replicate at its folder, or connect its GitHub or GitLab repository on the paid plan.
+2. Replicate reads the code, writes a summary of the product you can correct, and finds your components and design values.
+3. Add agents and work the same way.
+
+The app can be used in English or Italian. The agents can chat in your own language.
+
+
+TEAMS
+
+- A team shares one board, kept up to date through its own private GitHub or GitLab repository.
+- Invite people by email. They need only a free Replicate account.
+- Roles decide who can change goals, product knowledge and settings, and who can mark work as tested.
+- On the paid plan, your own Claude chats and other agents that support local MCP servers, such as Codex, can work on the board too.
+
+
+YOUR DATA
+
+- Your code, tickets and recordings stay on your computers and in your own repositories. They never reach the makers of Replicate.
+- What the makers have: your account email, project names, the emails of people on a project, and usage and safety facts, such as how many agents a project has or how big a ticket is.
+- Agents use your own Claude account, so what an agent reads goes to Anthropic, under your agreement with them.
+- What a team shares through its repository is locked, so someone who can only open the repository can't read the tickets.
+- You can back up a project to one file at any time, for free.
+
+
+PLANS
+
+Free
+- One person, one project of your own, two agents.
+- Code and board in folders on your computer.
+- Includes the bug recorder, bug replay, backups and updates.
+
+Paid
+- Your whole team, as many projects and as many agents as you need.
+- Code and board on GitHub or GitLab.
+- Your own Claude chats and other agents can work on the board.
+- Free to try for 30 days, once, with no card.
+- The owner of a project pays. The people they invite don't.
+- Not on sale yet. The price has not been announced.
+
+After the 30 days, a project that needs the paid plan becomes read-only until you pay or go back to the free limits. You can still read it and back it up.
+
+Your Claude plan is separate. You pay Anthropic for it, and Replicate adds no charge for AI.
+
+
+WHAT YOU NEED
+
+- A Mac with an Apple chip. There is no Windows or Linux version.
+- The Claude app and a paid Claude plan, Pro or higher. Agents count against that plan's limits.
+- A web product, or an idea for one.
+- An internet connection for the agents.
+
+
+WHEN IT IS NOT A GOOD FIT
+
+- Native mobile apps. Replicate tests web apps.
+- Teams on Windows or Linux.
+- People who want everything in a browser, with nothing to install.
+- People without a paid Claude plan, or who want agents to run on another company's AI.
+- A very small job, such as one simple page. A single Claude chat may be enough.
+
+
+HOW IT COMPARES
+
+Claude Code by itself
+- Claude Code is what Replicate's agents run on. By itself, you start each session, explain the work and check the result.
+- Replicate adds a team of agents that already know your product, a shared board, planning, design rules, checks before work goes in, and bug replay.
+- If you like working in Claude Code yourself, you still can. On the paid plan it can work on your Replicate board.
+
+Linear
+- Linear is a work tracker. Its coding agent runs in Linear's cloud and uses AI credits.
+- Replicate's agents run on your computer with your own Claude plan, and it adds product knowledge, design rules and bug replay.
+
+
+AN EXAMPLE
+
+Say you run an online shop and want customers to reorder with one click.
+1. You tell the Product Owner. It asks why it matters and how you will know it worked, then writes a Target with a few tickets.
+2. The Designer draws the button and its states with the components your shop already uses.
+3. The Dev builds it and looks at it in the running shop.
+4. The checks run. You merge it, or it goes in by itself, as you chose.
+5. QA tries it at phone size and finds that the button hides behind the cart. It files the bug with a recording.
+6. The Dev replays the bug, fixes it, and the replay shows it is gone.
+7. You release it.
+
+
+COMMON QUESTIONS
+
+Do I need to know how to code?
+Not to start. You can plan, design and test in plain words. For a serious product, it helps to have someone who can read code.
+
+Can people and agents work together on the same board?
+Yes. Any ticket can go to a person or an agent.
+
+Will agents change things without asking me?
+They work on tickets by themselves. You choose whether finished work waits for a person to merge it. Releasing, new team rules and brand changes always need a person.
+
+What does it cost to run the agents?
+They use your own Claude plan and its limits. Replicate shows what each run used, and you can set caps.
+
+Can I stop using it?
+Yes. Your code is an ordinary git project in your own folder or repository.
+
+When can I get it, and what will the paid plan cost?
+Neither has been announced.
+
+
+QUESTIONS THAT HELP SHOW IF IT FITS
+
+- What are you building, and is it a web product?
+- Do you have code already, or are you starting from nothing?
+- Who works on it today: just you, or a team?
+- What slows you down most: planning, design, building, or finding and fixing bugs?
+- Do you already use Claude, and do you work on a Mac?
